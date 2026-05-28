@@ -1,0 +1,42 @@
+# ── Virtual environment ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# ── Data files (too large + MISO terms of use) ────────────────────────────────
+*.pkl
+*.csv
+*.xls
+*.xlsx
+
+# ── Generated output folders ──────────────────────────────────────────────────
+cleaned/
+cleaned_extended/
+recent_data/
+weather_raw/
+model_results/
+walk_forward_results/
+baseline_analysis/
+weather_results/
+weather_results_v2/
+dl_results/
+
+# ── Jupyter checkpoints ───────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── OS files ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+
+# ── Logs and temp ─────────────────────────────────────────────────────────────
+*.log
+*.tmp
+fetch_progress.pkl
